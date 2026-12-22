@@ -1,22 +1,39 @@
-# Omarchy ASCII Roguelike
+# Omarchy ASCII Roguelike — Wiki
 
-A turn-based dungeon crawler in your terminal, built for [Omarchy](https://omarchy.org). Descend procedurally generated floors, fight monsters in ASCII, gather loot, and see how deep you can go before permadeath claims you.
+Welcome to the wiki for **Omarchy ASCII Roguelike**, a classic,
+dependency-free ASCII dungeon hack (with a line-based MUD mode) written in
+pure Python 3 standard library.
+
+You are `@`. Somewhere below on Depth 10 lies the **Amulet of Omarchy (`"`)**.
+Between you: true line-of-sight fog of war, closed doors (`+`), hidden traps
+(`^`), healing springs (`~`), nine monster species from rats to fire-breathing
+dragons, tiered weapons and armour, potions, scrolls, and stairs (`>` / `<`).
+Death is permanent.
 
 ## Pages
 
-- **[Playing](Playing)** — movement, combat, inventory, and surviving the depths
-- **[Development](Development)** — running from source, tests, and project layout
+- **[Playing](Playing)** — controls, Amulet quest, glyphs, monsters, loot,
+  tactics, Hall of Fame, and accessibility options.
+- **[Development](Development)** — code layout, raycast LOS architecture,
+  running tests, headless demo/selftest, seeds, and contributing.
 
 ## Quick start
 
-```bash
+```sh
 git clone https://github.com/sumoward/omarchy-ascii-roguelike.git
 cd omarchy-ascii-roguelike
-./install.sh
+python3 omarchy_rogue.py            # curses roguelike
+python3 omarchy_rogue.py --mud      # MUD mode
+python3 omarchy_rogue.py --seed 42  # deterministic dungeon
+python3 omarchy_rogue.py --scores   # view local Hall of Fame
 ```
 
-Then press **Super + Space** and search for "Roguelike", or run `ascii-roguelike` in a terminal.
+Requires Python 3.10+. No dependencies, nothing to install.
 
-## Licence
+## Links
 
-MIT. See [LICENSE](https://github.com/sumoward/omarchy-ascii-roguelike/blob/master/LICENSE).
+- Repository: https://github.com/sumoward/omarchy-ascii-roguelike
+- Licence: MIT, Copyright (c) 2026 Brian Ward
+- Accessibility: see `ACCESSIBILITY.md` in the repository — colour is
+  never the only signal, and `--no-colour` / `NO_COLOR` / MUD mode give a
+  fully plain-text game.
